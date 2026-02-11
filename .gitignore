@@ -1,0 +1,26 @@
+# Environment and secrets – never commit
+.env
+.env.local
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.eggs/
+
+# SQLite (optional; remove if you want to track DB)
+# *.db
+
+# Node / frontend
+node_modules/
+dist/
+.npm
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
